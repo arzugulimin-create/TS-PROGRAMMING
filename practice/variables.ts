@@ -4,6 +4,7 @@ num =100;
 
 console.log(num);
 
-let studentName:string;
+let studentName:string="James";
 
-studentName = "John Doe";//not printing this
+console.log(studentName);
+

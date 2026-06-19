@@ -1,6 +1,6 @@
     export class Employee{
 
-   public  employeeName!:string;
+   public  employeeName!:string; // typescript has strict propeties intialization check
    public employeeAge!:number;
    public employeeSalary!:number;
 
